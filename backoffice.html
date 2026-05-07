@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+<title>Metallerie</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/css/bootstrap.min.css"/>
+<style>
+body{ background-color:#f8f9fa; }
+.navbar-brand{ font-weight:600; letter-spacing:-.2px; }
+.nav-link{ font-size:14px; padding:.5rem .9rem; }
+.dropdown-item{ font-size:14px; }
+.welcome-card{ margin:60px auto; max-width:780px; border:1px solid rgba(0,0,0,.125); border-radius:.25rem; overflow:hidden; }
+.welcome-header{ background:#007bff; color:#fff; padding:.75rem 1.25rem; font-size:1rem; font-weight:500; }
+.welcome-body{ background:#fff; padding:1.25rem; font-size:14px; color:#212529; }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+  <a class="navbar-brand" href="#">Metallerie</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#nav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="nav">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html">Mes chantiers</a></li>
+      <li class="nav-item"><a class="nav-link" href="index.html">Créer chantier</a></li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Clients</a>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="https://metallerie.smf-services.fr/clients" target="_blank">Liste clients</a>
+          <a class="dropdown-item" href="https://metallerie.smf-services.fr/client/create" target="_blank">Créer client</a>
+        </div>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="https://metallerie.smf-services.fr/charges_affaires" target="_blank">Liste chargés d'affaire</a></li>
+      <li class="nav-item"><a class="nav-link" href="https://metallerie.smf-services.fr/personnels" target="_blank">Liste du personnel</a></li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Articles</a>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="https://metallerie.smf-services.fr/familles_articles" target="_blank">Famille article</a>
+          <a class="dropdown-item" href="https://metallerie.smf-services.fr/articles" target="_blank">Articles</a>
+        </div>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="https://metallerie.smf-services.fr/chantiers/recherche" target="_blank">Rechercher 🔍</a></li>
+    </ul>
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Kevin Tomczak</a>
+        <div class="dropdown-menu dropdown-menu-right">
+          <a class="dropdown-item" href="#">Mon profil</a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="#">Déconnexion</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="welcome-card">
+  <div class="welcome-header">Accueil</div>
+  <div class="welcome-body">Bienvenue dans le back office métallerie.</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
